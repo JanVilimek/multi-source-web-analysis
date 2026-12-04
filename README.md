@@ -17,8 +17,8 @@ There are no CLI flags. Steer with the question and constraints in chat:
 | Knob | What to say |
 |------|-------------|
 | **One question** | Ask a single decision or claim. If you mix two, the skill asks which one. |
-| **Dissent pass** | Add “include a counter-claim / opposing source”. |
-| **Language** | Ask in CS or EN - the answer follows the question language. |
+| **Dissent pass** | Add "include a counter-claim / opposing source". |
+| **Language** | Write the question in the language you want for the answer. |
 | **Strict thin-web** | Ask to fail closed on `Insufficient sources` when under two independent fetches (default behavior). |
 | **Seed URL** | Optional starting link; it is a seed, not the whole corpus. |
 
@@ -34,8 +34,8 @@ Hard rules baked into the skill (not optional knobs):
 **Contested claim**
 
 ```text
-Porovnej z vice nezavislych zdroju: plati tvrzeni Z?
-Zahrn i nesouhlasny zdroj.
+Compare independent sources: does claim Z hold?
+Include at least one dissenting source.
 ```
 
 **Open-web research**
@@ -48,8 +48,8 @@ and where do reputable sources disagree?
 **Triangulate after a rumor**
 
 ```text
-Analyza z webu: over tuto zpravu. Pokud je to jeden tiskovy release
-na vice webech, pocitej to jako jeden zdroj.
+Open-web research: verify this report. If it is one press release
+syndicated across many sites, count it as a single source.
 ```
 
 **Thin evidence expected**
@@ -60,7 +60,7 @@ say Insufficient sources - do not crown a winner.
 ```
 
 Trigger phrases also work: multi-source analysis, open-web research,
-analýza z webu, compare articles, triangulate sources.
+compare articles, triangulate sources.
 
 **Not for this skill:** one-article TL;DR, full transcript dump, or mining a
 local folder as the corpus.
