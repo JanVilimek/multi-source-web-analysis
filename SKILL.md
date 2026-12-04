@@ -6,8 +6,8 @@ description: >-
   when evidence is too thin. Use when the user asks for multi-source analysis,
   open-web research, compare articles, or triangulate sources. A bare mention of
   articles is not enough. Not for a concise summary of one article, video, or
-  audio URL (that job is tldr-summary), not for exhaustive extraction of one
-  source or transcript (know-how-dump), and not for local-file corpus mining.
+  audio URL, not for exhaustive extraction of one source or transcript, and
+  not for local-file corpus mining.
 
 license: MIT
 metadata:
@@ -27,8 +27,8 @@ instead of crowning a winner. Prior art: [references/sources.md](references/sour
 
 ## When not to use
 
-- Concise summary of one article, video, or audio URL. Stop. That job is `tldr-summary`.
-- Exhaustive extraction of one source or transcript. Stop. That job is `know-how-dump`.
+- Concise summary of one article, video, or audio URL. Stop. Out of scope for this skill.
+- Exhaustive extraction of one source or transcript. Stop. Out of scope for this skill.
 - Mining a local folder as the research corpus. Stop. Local files are not the corpus.
 - Checking a claim, comparing articles, or answering from the open web. Stay.
   A single URL is only a seed, not the whole corpus.
