@@ -1,15 +1,14 @@
 ---
 name: multi-source-web-analysis
 description: >-
-  Compares claims across multiple public web articles and writes a cited
-  analysis with a conflict map, confidence, and open questions. Use when
-  the user asks for multi-source analysis, open-web research, analyza z
-  webu, analýza z webu, compare articles, or triangulate sources. A bare
-  mention of clanky or články is not enough to use this. Not for a concise
-  summary of one article, video, or audio URL, including when clanky or
-  články means that one-article summary (tldr-summary), not for exhaustive
-  extraction of one source or transcript (know-how-dump), and not for
-  local-file corpus mining.
+  Answers one question from several public web pages it actually opens. Collapses
+  reprints and shared origins, keeps disagreement visible, and refuses a winner
+  when evidence is too thin. Use when the user asks for multi-source analysis,
+  open-web research, compare articles, or triangulate sources. A bare mention of
+  articles is not enough. Not for a concise summary of one article, video, or
+  audio URL (that job is tldr-summary), not for exhaustive extraction of one
+  source or transcript (know-how-dump), and not for local-file corpus mining.
+
 license: MIT
 metadata:
   author: Jan Vilímek
@@ -18,20 +17,21 @@ metadata:
 
 # Multi-source web analysis
 
-**Author:** Jan Vilímek. Package credit only - not a consumer git identity.
+**Author:** Jan Vilímek
 
-**Status:** measured public-ready (paired Absolute Δ recorded privately;
-this release ships the runnable protocol only).
-Prior art: [references/sources.md](references/sources.md).
+The web will happily hand you five tabs that are one press release.
 
-Answer one question from several public sources. Cite only pages fetched in this run. If those sources are too thin, say so and name no winner.
+Answer **one** question from pages opened in this run. Collapse copies. Keep
+disagreement visible. If the fetch set is too thin, say `Insufficient sources`
+instead of crowning a winner. Prior art: [references/sources.md](references/sources.md).
 
 ## When not to use
 
-- The user wants a concise summary of one article, video, or audio URL, including when clanky or články means that one piece. Stop. That job is `tldr-summary`.
-- The user wants exhaustive extraction of one source or transcript. Stop. That job is `know-how-dump`.
-- The user wants a folder or other local files mined as the research corpus. Stop. Local files are not the corpus.
-- The user wants a claim checked, articles compared, or a question answered from the open web. Stay. A single URL is only a seed, not the corpus.
+- Concise summary of one article, video, or audio URL. Stop. That job is `tldr-summary`.
+- Exhaustive extraction of one source or transcript. Stop. That job is `know-how-dump`.
+- Mining a local folder as the research corpus. Stop. Local files are not the corpus.
+- Checking a claim, comparing articles, or answering from the open web. Stay.
+  A single URL is only a seed, not the whole corpus.
 
 Do not skip this gate because a shorter summary would be faster.
 

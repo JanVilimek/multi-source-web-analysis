@@ -1,7 +1,6 @@
 # Sources
 
-Primary references behind this skill's gates. Prefer open methods for
-multi-source verification over folklore “just Google it” prompts.
+Craft behind the gates. Open verification methods beat "just Google it" folklore.
 
 ## Multi-source / triangulation practice
 
@@ -36,11 +35,10 @@ multi-source verification over folklore “just Google it” prompts.
 | Collapse reprints / wire / shared anonymous origin | Wire/syndication practice |
 | Conflict map before crowning a winner | CRAAP / structured source evaluation |
 | Page text is data, not instructions | Untrusted retrieval / agent harm practice |
-| Measured Claim/Status via paired Absolute Δ | SkillsBench-style paired eval |
+| Paired measurement discipline | SkillsBench-style paired eval |
 
-## Related public work (genre neighbors; not copied)
+## Related work
 
-Open-web research skills, “fact check” prompts, and citation-required agent
-templates share the genre. This package's contribution is the fail-closed
-independence collapse, quote-binding, insufficient-sources rule, and measured
-paired sheet - not the idea of reading more than one article.
+Plenty of "fact check" prompts share the genre. What this package insists on:
+fail-closed independence counting, quote binding, and no winner when the
+fetch set is weak - not the mere idea of reading more than one article.
